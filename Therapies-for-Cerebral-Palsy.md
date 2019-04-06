@@ -8,4 +8,4 @@ Occasionally, due to the muscles issues which the kids with cerebral palsy face,
 
 Due to the motor conditions which are typically connected with cerebral palsy, kids will see problems in consuming very. Sometimes they will not even be able to speak. To help you with all this, specific utensils that could supply grip and also meet up with the special demands of the kid may be used while feeding as well as correspondence aid may be used assist the kid understand or even talk. No matter, it's crucial that some amounts of education with cerebral palsy is going on.
 
-Find More Information: [Toys for cerebral palsy](https://www.healthpally.com/care-and-toys-for-cerebral-palsy/)
+Find More Information: [https://www.healthpally.com/care-and-toys-for-cerebral-palsy/](https://www.healthpally.com/care-and-toys-for-cerebral-palsy/)
